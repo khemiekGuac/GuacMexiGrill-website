@@ -87,3 +87,50 @@ tagging for this email to avoid duplicate parameters.
 - [ ] Send to the same lists as the Holiday Gift Card email
 - [ ] Send tests to Gmail (web + app), Outlook desktop, and iPhone Mail
 - [ ] Schedule the reminder to non-clickers around Dec 8–12 (office parties book early)
+
+---
+
+# It's Soup Weather email (Dec 2026 – Feb 2027)
+
+Template: `soup-weather-2026.html` (Constant Contact → Create → Email → **Custom Code**).
+Images: `images/email/soup-weather-2026/`, live at `https://guacmexigrill.ca/images/email/soup-weather-2026/`
+once this branch is merged and deployed. **Merge before sending a test**, or images will break.
+Layout modelled on a menu-style restaurant email: nav bar, big hero, alternating light/dark
+blocks, a circle-photo split, a colourful promo banner and a pre-footer callout.
+
+## Offer
+12 oz build-your-own soup starting from $7.69 (rice, black beans, red onions, green peppers, salsa,
+choice of tofu, chicken, carnitas or ground beef, topped with taco crisps and cilantro).
+Participating Canadian locations until Feb 17, 2027. Matches `ltos.html#soup-weather`.
+Order CTAs go to online ordering (Koomi); info CTAs go to `/ltos#soup-weather`.
+
+## Subject lines (A/B test the first two)
+| | Subject | Preheader |
+|---|---|---|
+| A | It's soup weather 🥣 | New 12 oz build-your-own soup, starting from $7.69. Cold outside, GUAC inside. |
+| B | Cold outside. GUAC inside. | Build your own bowl of soup from $7.69. Pick your protein, add the crunch. |
+| C | New: soup, the GUAC way | Rice, beans, salsa, your protein and taco crisps. From $7.69. |
+
+The preheader is hard-coded at the top of the HTML (matches A); update it to match the subject you send.
+
+## Email flow
+1. Nav bar: Menu · Soup · Locations · Order
+2. Hero: "It's Soup Weather." (live text) + Order Now + soup photo fading into the background
+3. Build your own bowl: "Starting from $7.69" + See the Soup
+4. What's in the bowl: 3 layers (base, protein, crunch)
+5. Dark split: circle photo + "Order ahead. Grab it hot." + Order Online
+6. **Interstitial banner:** Gift Bold, free burrito with a $25+ gift card (in-store through Dec 26) → `/gift-card#gift-bold`
+7. **Pre-footer callout:** holiday catering, one line + Plan Your Catering → `/catering-offers#deals`
+8. Footer: logo, socials, 3 link columns, fine print for all three offers. Constant Contact adds the
+   address and unsubscribe block automatically.
+
+## Tracking
+`utm_campaign=soup_weather_2026`, `utm_content` = `nav_*`, `logo`, `price_cta`, `giftcard_banner*`,
+`catering_*`, `footer_*`. Koomi order links carry no UTMs. Turn off Constant Contact's own UTM
+tagging for this email to avoid duplicate parameters.
+
+## Before sending
+- [ ] Gift card banner expires Dec 26: for sends after that, delete the `INTERSTITIAL BANNER` row
+- [ ] Catering callout is holiday-specific: remove or reword for sends after the holidays
+- [ ] Confirm soup is orderable online at every participating location (else point Order CTAs to Locations)
+- [ ] Send tests to Gmail (web + app), Outlook desktop, and iPhone Mail
