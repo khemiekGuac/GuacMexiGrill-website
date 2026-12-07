@@ -121,12 +121,12 @@ The preheader is hard-coded at the top of the HTML (matches A); update it to mat
 5. Dark split: circle photo + "Order ahead. Grab it hot." + Order Online
 6. **Interstitial banner:** Gift Bold, free burrito with a $25+ gift card (in-store through Dec 26) → `/gift-card#gift-bold`
 7. **Pre-footer callout:** holiday catering, one line + Plan Your Catering → `/catering-offers#deals`
-8. Footer: logo, socials, 3 link columns, fine print for all three offers. Constant Contact adds the
+8. Footer (same as the other campaigns): logo, Soup · Menu · Locations, socials, fine print for all three offers. Constant Contact adds the
    address and unsubscribe block automatically.
 
 ## Tracking
 `utm_campaign=soup_weather_2026`, `utm_content` = `nav_*`, `logo`, `price_cta`, `giftcard_banner*`,
-`catering_*`, `footer_*`. Koomi order links carry no UTMs. Turn off Constant Contact's own UTM
+`catering_*`, `footer_logo`, `footer_soup`, `footer_menu`, `footer_locations`. Koomi order links carry no UTMs. Turn off Constant Contact's own UTM
 tagging for this email to avoid duplicate parameters.
 
 ## Before sending
