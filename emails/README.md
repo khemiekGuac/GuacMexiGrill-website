@@ -95,8 +95,9 @@ tagging for this email to avoid duplicate parameters.
 Template: `soup-weather-2026.html` (Constant Contact → Create → Email → **Custom Code**).
 Images: `images/email/soup-weather-2026/`, live at `https://guacmexigrill.ca/images/email/soup-weather-2026/`
 once this branch is merged and deployed. **Merge before sending a test**, or images will break.
-Layout modelled on a menu-style restaurant email: nav bar, big hero, alternating light/dark
-blocks, a circle-photo split, a colourful promo banner and a pre-footer callout.
+Same skeleton as the holiday emails (utility bar, logo, two-tone headline, hero photo, offer + button,
+dark 3-step band, footer). What sets it apart: the soup photo fading into the page, a circle-photo split,
+the Gift Bold promo banner and the catering pre-footer in place of an urgency band.
 
 ## Offer
 12 oz build-your-own soup starting from $7.69 (rice, black beans, red onions, green peppers, salsa,
@@ -114,18 +115,18 @@ Order CTAs go to online ordering (Koomi); info CTAs go to `/ltos#soup-weather`.
 The preheader is hard-coded at the top of the HTML (matches A); update it to match the subject you send.
 
 ## Email flow
-1. Nav bar: Menu · Soup · Locations · Order
-2. Hero: "It's Soup Weather." (live text) + Order Now + soup photo fading into the background
-3. Build your own bowl: "Starting from $7.69" + See the Soup
-4. What's in the bowl: 3 layers (base, protein, crunch)
-5. Dark split: circle photo + "Order ahead. Grab it hot." + Order Online
+1. Utility bar + logo (same as the other campaigns)
+2. Hero: "It's Soup Weather." two-tone headline (live text) + soup photo fading into the background
+3. Offer + primary CTA: "Starting from $7.69" + Order Soup Now
+4. What's in the bowl: 3 layers (base, protein, crunch), dark band like "How it works"
+5. Split: circle photo + "Order ahead. Grab it hot." + Order Online text link
 6. **Interstitial banner:** Gift Bold, free burrito with a $25+ gift card (in-store through Dec 26) → `/gift-card#gift-bold`
 7. **Pre-footer callout:** holiday catering, one line + Plan Your Catering → `/catering-offers#deals`
 8. Footer (same as the other campaigns): logo, Soup · Menu · Locations, socials, fine print for all three offers. Constant Contact adds the
    address and unsubscribe block automatically.
 
 ## Tracking
-`utm_campaign=soup_weather_2026`, `utm_content` = `nav_*`, `logo`, `price_cta`, `giftcard_banner*`,
+`utm_campaign=soup_weather_2026`, `utm_content` = `logo`, `giftcard_banner*`,
 `catering_*`, `footer_logo`, `footer_soup`, `footer_menu`, `footer_locations`. Koomi order links carry no UTMs. Turn off Constant Contact's own UTM
 tagging for this email to avoid duplicate parameters.
 
